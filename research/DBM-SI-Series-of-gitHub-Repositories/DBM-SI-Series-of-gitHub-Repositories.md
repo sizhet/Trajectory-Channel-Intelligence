@@ -388,3 +388,8 @@
 106. Residual and Directional Intelligence (RDI) - \
     From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing. \
     Repository: https://github.com/sizhet/Residual-and-Directional-Intelligence 
+
+107. Trajectory Channel Intelligence (TCI) - \
+    From Cross-section Computation to Growing Method Intelligence and AI-Native Process Decision Systems. \
+    Repository: https://github.com/sizhet/Trajectory-Channel-Intelligence
+  
