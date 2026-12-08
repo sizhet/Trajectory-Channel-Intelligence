@@ -332,4 +332,13 @@ A trajectory records a path. A channel organizes a family of paths. A qualified 
 
 The research ambition of TCI is to make this progression addressable, measurable, testable and open to collective learning, while preserving the evidence and constraints that give each structural object its meaning.
 
+---
+
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 > Build the smallest qualified computation first. Let residuals identify the next intelligence to grow.
