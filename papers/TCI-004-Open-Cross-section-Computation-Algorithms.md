@@ -137,7 +137,10 @@ See TCI-005 and SPEC-004 for the detailed indexing architecture.
 
 Given nonempty passages, define
 
-$$H=\mathrm{conv}(P_u)=\left\{\sum_j\lambda_jp_j\:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
+$$H=\mathrm{conv}(P_u)=\left\lbrace\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\rbrace.$$
+
+$$H=\mathrm{conv}(P_u)=\left\\{\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\\}.$$
+
 
 $$H=\mathrm{conv}(P_u)=\left\{\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
 
