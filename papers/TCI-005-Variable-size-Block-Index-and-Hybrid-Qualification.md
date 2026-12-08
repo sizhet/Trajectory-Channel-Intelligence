@@ -304,8 +304,6 @@ An important cross-domain relay is to test whether MI-SESI and AI Geometrics can
 - [EXT-007 — Discrete–Continuous Perspective Unification](../extensions/EXT-007-Discrete-Continuous-Perspective-Unification.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links to planned repository assets are intentional and may remain unresolved until those assets are generated.
-
 ## 19. Conclusion
 
 Variable-size Block Indexing offers a concrete way to combine discrete addressing with continuous geometric qualification. Its central principle is to certify what can be decided cheaply and return unresolved distinctions to the appropriate original computation. This preserves the distinction between evidence, geometry, index representation and domain qualification.

@@ -195,7 +195,7 @@ A useful future relay is to organize method execution traces as trajectories, gr
 
 ## 14. Proposed implementation contract
 
-The following illustrative record is a design proposal aligned with the planned [SPEC-006](../specs/SPEC-006-Channel-Graph-and-Switching-Interface.md). It is not a finalized serialization standard.
+The following illustrative record is a design proposal aligned with [SPEC-006](../specs/SPEC-006-Channel-Graph-and-Switching-Interface.md). It is not a finalized serialization standard.
 
 ```yaml
 graph_id: TCG-DEMO
@@ -275,7 +275,7 @@ These are paper-local identifiers to be mapped to the repository-wide hypotheses
 
 ## 19. Contribution boundaries and related work
 
-Directed multigraphs, state-space planning, hierarchical planning, automata, hybrid systems, roadmap planning, constraint programming, graph search and versioned data structures provide established conceptual and algorithmic baselines. TCG should be compared with these rather than presented as their replacement. The proposed contribution is the joint organization of CCC-based experience channels, typed transition semantics, multi-perspective qualification, reversible evolution and explicit method-learning assets. A systematic literature review and novelty assessment remain open; see the planned [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md).
+Directed multigraphs, state-space planning, hierarchical planning, automata, hybrid systems, roadmap planning, constraint programming, graph search and versioned data structures provide established conceptual and algorithmic baselines. TCG should be compared with these rather than presented as their replacement. The proposed contribution is the joint organization of CCC-based experience channels, typed transition semantics, multi-perspective qualification, reversible evolution and explicit method-learning assets. A systematic literature review and novelty assessment remain open; see [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md).
 
 ## 20. Open relays and research navigation
 

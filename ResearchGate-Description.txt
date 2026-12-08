@@ -15,7 +15,7 @@ Beyond its engineering foundation, TCI investigates the hypothesis that large la
 
 A cross-cutting research perspective is that discrete and continuous computation can serve as complementary, transformable perspectives of shared structural objects. The selection and transformation of these perspectives may themselves become objects of method learning, subject to explicit approximation, information-loss, and capability boundaries.
 
-The planned v0.1.0 research baseline comprises 12 papers, 8 specifications, 10 examples, 7 extensions, 6 research governance documents, and 14 architectural figures. It defines eight structural research claims, ten testable hypotheses, and thirteen candidate research relays. This release is a research and engineering specification, not a claim of a completed or independently validated general-purpose intelligence system.
+The v0.1.0 research baseline comprises 12 papers, 8 specifications, 10 examples, 7 extensions, 6 research governance documents, and 14 architectural figures. It defines eight structural research claims, ten testable hypotheses, and thirteen candidate research relays. This release is a research and engineering specification, not a claim of a completed or independently validated general-purpose intelligence system.
 
 TCI invites contributions in computational geometry, hybrid computation, process decision intelligence, structural learning, method transfer, software architecture, and controlled LLM experiments. Independent implementations, reproducible benchmarks, counterexamples, negative results, and refinements of capability boundaries are particularly welcome.
 

@@ -309,8 +309,6 @@ Logical trajectory channels introduce additional questions: whether logical stag
 - [EXT-007 — Discrete–Continuous Perspective Unification](../extensions/EXT-007-Discrete-Continuous-Perspective-Unification.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Forward references identify planned repository assets.
-
 ## 19. Conclusion
 
 A trajectory channel should not be confined to one fixed representation or one computational resolution. Shared native evidence can support multiple qualified views, while conservative refinement can allocate computation to the distinctions that matter. The central requirement is to preserve the meaning, provenance and capability boundary of each view.

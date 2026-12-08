@@ -300,8 +300,6 @@ Open research questions include how to learn alignment-aware retrieval policies,
 - [EXT-001 — Selection and Channel Switching Intelligence](../extensions/EXT-001-Selection-and-Channel-Switching-Intelligence.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links refer to the planned repository structure and may remain unresolved until the corresponding assets are created.
-
 ## 18. Conclusion
 
 Localization discovers where a process may be. Selection determines which qualified future is preferable under a declared objective. Switching establishes whether a transition between channel contexts is admissible. Their separation makes historical experience useful without confusing geometric similarity with reachability or desirability.

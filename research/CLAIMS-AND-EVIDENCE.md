@@ -326,7 +326,7 @@ TCI v0.1.0 should be presented as a specification-first research program with ma
 
 The strongest immediate engineering relay is to reproduce the computing fixtures, establish independent oracles, implement the plugin contracts and measure correctness and cost. The broader research relays should progress only with evidence appropriate to their claims.
 
-Companion documents (planned repository paths):
+Companion documents:
 
 - [TESTABLE-HYPOTHESES.md](TESTABLE-HYPOTHESES.md) — experimental hypotheses and falsification protocols.
 - [OPEN-RESIDUALS-AND-RELAY.md](OPEN-RESIDUALS-AND-RELAY.md) — unresolved questions and research handoffs.

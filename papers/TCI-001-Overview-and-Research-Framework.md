@@ -279,7 +279,8 @@ The core series develops representation (TCI-002), alignment (TCI-003), algorith
 
 The eight specifications define proposed interfaces. EX-001 through EX-006 support the initial kernel; EX-007 through EX-009 extend channel intelligence and transfer; EX-010 proposes controlled distillation research. The seven extensions preserve independent relay directions: selection and switching, branching, method learning, architectural migration, implicit LLM channels, active distillation, and discrete–continuous unification.
 
-Researchers may contribute a new plugin, counterexample, benchmark, alignment method, domain adapter, or controlled learning experiment without implementing the entire architecture. Each contribution should declare assumptions, version, evidence, capability boundaries, and unresolved residuals. See [CONTENTS](../CONTENTS.md), [RELAY-INVITATION](../RELAY-INVITATION.md), and [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md). These links refer to planned companion assets in the v0.1.0 repository.
+Researchers may contribute a new plugin, counterexample, benchmark, alignment method, domain adapter, or controlled learning experiment without implementing the entire architecture. Each contribution should declare assumptions, version, evidence, capability boundaries, and unresolved residuals. See [CONTENTS](../CONTENTS.md), [RELAY-INVITATION](../RELAY-INVITATION.md), and [CLAIMS-AND-EVIDENCE](../research/CLAIMS-AND-EVIDENCE.md). 
+These links refer to companion assets in the v0.1.0 repository.
 
 ## 17. Conclusion
 
