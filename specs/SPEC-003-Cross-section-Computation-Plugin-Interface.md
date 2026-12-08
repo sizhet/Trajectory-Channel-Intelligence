@@ -192,6 +192,8 @@ $$H=\operatorname{conv}(P)=\left\{\sum_j\lambda_j p_j:\lambda_j\ge0,\ \sum_j\lam
 
 The exact reference region with optional Euclidean extension `s >= 0` is
 
+$$S_{13}=H\oplus B(0,s)=\{x:\mathrm{dist}(x,H)\le s\}.$$
+
 $$S_{13}=H\oplus B(0,s)=\{x:\operatorname{dist}(x,H)\le s\}.$$
 
 This region contains the eligible input positions and every convex combination of them. Convexity is a modeling assumption, not an observed fact. A forbidden gap between historical clusters may be filled by the hull.
