@@ -78,7 +78,7 @@ Given state $z$ and edge $e$, qualification checks source membership, guard sati
 
 For a deterministic transition with intermediate trace $\tau$, an illustrative acceptance condition is
 
-$$g_e(z)\land D_e(z)\land \operatorname{ValidTrace}(\tau)\land \operatorname{TargetQualified}(F_e(z)).$$
+$$g_e(z)\land D_e(z)\land \mathrm{ValidTrace}(\tau)\land \mathrm{TargetQualified}(F_e(z)).$$
 
 Each predicate must have declared semantics. Unknown evidence is not silently converted into either truth or falsity. Use `PASS`, `FAIL`, and `UNRESOLVED` for the composite decision; a geometric plugin may retain its Boolean membership interface when its inputs are valid. For stochastic transitions, a domain-approved risk policy is needed; expected success alone does not certify safety.
 
@@ -96,7 +96,7 @@ Forward organization starts from the current native state and proposes applicabl
 
 For target state set $Y$, the deterministic preimage is
 
-$$\operatorname{Pre}_e(Y)=\{z\in D_e:g_e(z)\land F_e(z)\in Y\}.$$
+$$\mathrm{Pre}_e(Y)=\{z\in D_e:g_e(z)\land F_e(z)\in Y\}.$$
 
 Approximate preimages are proposals unless their guarantees are established. Forward and reverse candidates meet through compatibility of native state, coordinate, context, resource and evidence. Matching channel identifiers alone is insufficient.
 

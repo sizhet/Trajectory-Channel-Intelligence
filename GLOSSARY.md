@@ -72,7 +72,7 @@ Primary references: [TCI-002](papers/TCI-002-CCC-Based-Trajectory-and-Channel-Re
 | Direct directory | A mapping from finest-resolution cell addresses to adaptive leaf records. Expected constant-time hash lookup may trade memory for query cost. |
 | Break-even query volume | The workload size at which index construction and maintenance costs are offset by query savings, under measured workload assumptions. |
 
-For passage positions $p_j$, Algorithm 11 uses $c=\frac{1}{m}\sum_j p_j$ and $R=\max_j\|p_j-c\|+s$. Algorithm 12 uses $S=\bigcup_j B(p_j,r_j)$. Algorithm 13A uses $S=\operatorname{conv}(P)\oplus B(0,s)$. These are established geometric operations organized under proposed TCI contracts, not claims of new mathematical discoveries. Empty input, invalid radii, dimensional mismatch and numerical uncertainty require explicit handling.
+For passage positions $p_j$, Algorithm 11 uses $c=\frac{1}{m}\sum_j p_j$ and $R=\max_j\|p_j-c\|+s$. Algorithm 12 uses $S=\bigcup_j B(p_j,r_j)$. Algorithm 13A uses $S=\mathrm{conv}(P)\oplus B(0,s)$. These are established geometric operations organized under proposed TCI contracts, not claims of new mathematical discoveries. Empty input, invalid radii, dimensional mismatch and numerical uncertainty require explicit handling.
 
 ![Cross-section algorithms](figures/Fig-004-Three-Cross-section-Construction-Algorithms.png)
 

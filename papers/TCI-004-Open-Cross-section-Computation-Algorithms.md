@@ -137,9 +137,9 @@ See TCI-005 and SPEC-004 for the detailed indexing architecture.
 
 Given nonempty passages, define
 
-$$H=\operatorname{conv}(P_u)=\left\{\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
+$$H=\mathrm{conv}(P_u)=\left\{\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
 
-A nonnegative Euclidean extension margin $s$ gives the Minkowski sum $S_{13}=H\oplus B(0,s)$. Equivalently, membership is $\operatorname{dist}(x,H)\le s$. At zero margin the region is exactly the convex hull, possibly lower-dimensional.
+A nonnegative Euclidean extension margin $s$ gives the Minkowski sum $S_{13}=H\oplus B(0,s)$. Equivalently, membership is $\mathrm{dist}(x,H)\le s$. At zero margin the region is exactly the convex hull, possibly lower-dimensional.
 
 In two dimensions, a full-dimensional hull can be built by a standard sorting-based algorithm in O(m log m) time; membership can use oriented edge tests in O(h), where h is the number of hull vertices. Degenerate point and segment hulls require explicit handling. In higher dimensions, hull complexity can grow rapidly; convex feasibility or distance minimization may be preferable. Numerical tolerances and solver termination must be recorded.
 
