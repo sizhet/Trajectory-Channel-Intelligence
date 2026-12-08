@@ -137,6 +137,8 @@ See TCI-005 and SPEC-004 for the detailed indexing architecture.
 
 Given nonempty passages, define
 
+$$H=\mathrm{conv}(P_u)=\left\{\sum_j\lambda_jp_j\:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
+
 $$H=\mathrm{conv}(P_u)=\left\{\sum_j\lambda_jp_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
 
 A nonnegative Euclidean extension margin $s$ gives the Minkowski sum $S_{13}=H\oplus B(0,s)$. Equivalently, membership is $\mathrm{dist}(x,H)\le s$. At zero margin the region is exactly the convex hull, possibly lower-dimensional.
