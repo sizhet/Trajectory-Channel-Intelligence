@@ -188,7 +188,7 @@ Insertion can add a ball locally; removal and radius revision require dependency
 
 Define the convex hull
 
-$$H=\mathrm{conv}(P)=\left\{\sum_j\lambda_j p_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\}.$$
+$$H=\mathrm{conv}(P)=\left\\{\sum_j\lambda_j p_j:\lambda_j\ge0,\ \sum_j\lambda_j=1\right\\}.$$
 
 The exact reference region with optional Euclidean extension `s >= 0` is
 
