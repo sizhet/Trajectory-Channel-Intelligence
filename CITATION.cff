@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this research framework, its specifications, examples, or figures, please cite this release."
+title: "Trajectory Channel Intelligence (TCI): From Cross-section Computation to Growing Method Intelligence and AI-Native Process Decision Systems"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: 0.1.0
+repository-code: "https://github.com/sizhet/Trajectory-Channel-Intelligence"
+abstract: >-
+  Trajectory Channel Intelligence (TCI) is a specification-first research program
+  investigating how historical trajectories, represented as sequences of CCC-based
+  structural objects, can be organized into computable, selectable, and incrementally
+  evolving trajectory channels. It proposes an open cross-section computation plugin
+  architecture, trajectory alignment, variable-size block indexing, hybrid qualification,
+  multi-perspective localization, channel selection and switching, and residual-driven
+  structural evolution. It further investigates growing method intelligence, cross-domain
+  process decision systems, and inheritance-based migration toward AI-native architectures.
+  The program explores the hypothesis of implicit logical trajectory channel intelligence
+  in large language models and proposes active channel distillation experiments.
+  Discrete and continuous computation are investigated as complementary perspectives
+  of shared structural objects. Architectural claims and research hypotheses remain
+  subject to independent implementation, experimentation, and qualification.
+keywords:
+  - Trajectory Channel Intelligence
+  - Structural Intelligence
+  - CCC
+  - Cross-section Computation
+  - Variable-size Block Index
+  - Two-Ways CCC
+  - Differential Trees
+  - Constrained Delta Evolution
+  - Growing Method Intelligence
+  - Process Decision Intelligence
+  - AI-Native Architecture
+  - Large Language Models
+  - Active Trajectory Channel Distillation
+  - Discrete-Continuous Perspective Unification
+# Add date-released and doi after the actual release and DOI registration.
+# Confirm repository URL and license before publication.

@@ -1,0 +1,24 @@
+Trajectory Channel Intelligence (TCI)
+From Cross-section Computation to Growing Method Intelligence and AI-Native Process Decision Systems
+
+Version 0.1.0 | Initial Research Release
+
+Trajectory Channel Intelligence (TCI) is a specification-first research program investigating how historical trajectories, represented as sequences of CCC-based structural objects, can be organized into computable, selectable, and incrementally evolving trajectory channels.
+
+The program begins with three lightweight cross-section computation methods: centroid-radius envelopes, observed-passage unions, and convex-region construction. An open plugin architecture separates trajectory alignment, cross-section extraction, geometric membership, and independent qualification. Variable-size Block Indexing and differential-tree organization provide a foundation for hybrid discrete–continuous computation, with native evaluation retained where index certificates cannot resolve membership.
+
+TCI extends these computing primitives toward multi-perspective localization, channel selection and switching, typed channel graphs, and residual-driven structural evolution. It investigates both the learning of methods that construct and operate on channels and the organization of problem-solving trajectories into reusable method channels. Constrained Delta Evolution (CDE) provides a proposed framework for qualifying candidate changes, preserving evidence, and supporting reversible structural updates.
+
+Two proposed cross-domain engineering projects, Market Informetrics and Structural Intelligence (MI-SESI) and AI Geometrics, provide candidate settings for evaluating shared computing primitives while retaining independent domain-specific qualification. TCI further explores the inheritance-based migration of existing professional software toward AI-native process decision architectures through algorithm encapsulation, structural alignment, AI-assisted method orchestration, and growing method intelligence.
+
+Beyond its engineering foundation, TCI investigates the hypothesis that large language models may acquire implicit logical trajectory channel intelligence through large-scale language learning. Active trajectory channel distillation is proposed as a controlled experimental direction for studying the effects of path diversity, coverage, connectivity, boundary evidence, and structural organization on method transfer and generalization. Behavioral improvements alone would not establish an internal channel mechanism; representational and causal evidence would also be required.
+
+A cross-cutting research perspective is that discrete and continuous computation can serve as complementary, transformable perspectives of shared structural objects. The selection and transformation of these perspectives may themselves become objects of method learning, subject to explicit approximation, information-loss, and capability boundaries.
+
+The planned v0.1.0 research baseline comprises 12 papers, 8 specifications, 10 examples, 7 extensions, 6 research governance documents, and 14 architectural figures. It defines eight structural research claims, ten testable hypotheses, and thirteen candidate research relays. This release is a research and engineering specification, not a claim of a completed or independently validated general-purpose intelligence system.
+
+TCI invites contributions in computational geometry, hybrid computation, process decision intelligence, structural learning, method transfer, software architecture, and controlled LLM experiments. Independent implementations, reproducible benchmarks, counterexamples, negative results, and refinements of capability boundaries are particularly welcome.
+
+Research principle: Build the smallest qualified computation first. Preserve the residuals. Let independent evidence determine the next intelligence to grow.
+
+Keywords: Trajectory Channel Intelligence; Structural Intelligence; CCC; Cross-section Computation; Variable-size Block Index; Two-Ways CCC; Differential Trees; Constrained Delta Evolution; Growing Method Intelligence; Process Decision Intelligence; AI-Native Architecture; Large Language Models; Active Trajectory Channel Distillation; Discrete-Continuous Perspective Unification.
