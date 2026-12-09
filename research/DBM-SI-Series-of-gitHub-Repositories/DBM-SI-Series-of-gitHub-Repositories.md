@@ -392,4 +392,9 @@
 107. Trajectory Channel Intelligence (TCI) - \
     From Cross-section Computation to Growing Method Intelligence and AI-Native Process Decision Systems. \
     Repository: https://github.com/sizhet/Trajectory-Channel-Intelligence
-  
+ 
+108. Market Curve Normalization and Method Learning Proliferation (MCN-MLP) - \
+    From Bottom-Up Structural Composition and Growing Control Intelligence to Endogenous Method Learning Proliferation. \
+    Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation 
+    
+ 
