@@ -121,11 +121,40 @@ Increasing a nonnegative margin with a fixed centroid and radius cannot remove a
 
 ## 9. Experiment E — New passage and candidate evolution
 
+### E1 — Envelope expansion and false acceptance
+
 At station 1, propose a new passage `(4,0)` while retaining the old two passages. The candidate centroid becomes `(4/3,0)`, the maximum distance is `10/3 m`, and the effective radius is `23/6 m` for `s=0.5 m`.
 
-The query `(3,0)` changes from No to Yes, although its reference label remains No. The new passage can be admitted only after evidence qualification. Even if that passage is independently qualified, the changed envelope must undergo regression checks. Recomputing the centroid can also remove formerly accepted points; adding evidence does not in general prove set inclusion for a centroid-radius model. For example, starting from centers (-2,0) and (2,0), adding (4,0) shifts the envelope and excludes the previously accepted point (-2.5,0).
+The query `(3,0)` changes from No to Yes, although its reference label remains No. The old boundary point `(-2.5,0)` remains accepted: its distance to the new centroid equals `23/6 m`. Indeed, the old ball is contained in this particular candidate ball, since the center displacement plus the old radius equals the new radius. This collinear example is an expansion witness, not a non-monotonicity witness.
 
-Record a candidate delta against the original version, recompute affected sections and invalidate dependent certificates. Compare with alternatives such as a local passage union or a context-qualified fork. Preserve the published version until independent qualification succeeds. See SPEC-007.
+### E2 — Non-monotonic evolution under centroid recomputation
+
+Independently start from the same original passages `(-2,0)` and `(2,0)` and the same extension `s=0.5 m`. Do not accumulate the E1 passage. Add the non-collinear passage `(0,1)` instead.
+
+The original center and effective radius are $(0,0)$ and $5/2$ m. The candidate center and effective radius are
+
+$$C'=(0,1/3),\qquad R'+s=\frac{\sqrt{37}}{3}+\frac12\approx2.527588\ \mathrm{m}.$$
+
+The maximum distance is attained at both original passages; the new passage is only $2/3$ m from the candidate center. All three construction passages remain accepted.
+
+For the old boundary query $q=(0,-5/2)$, the original radial margin is zero, whereas the candidate radial margin is
+
+$$\Delta'(q)=\frac{17}{6}-\left(\frac{\sqrt{37}}{3}+\frac12\right)=\frac{7-\sqrt{37}}{3}\approx0.305746\ \mathrm{m}>0.$$
+
+Thus the old model returns Yes and the candidate returns No. Conversely, `(0,2.75)` is outside the old model but inside the candidate. The two accepted regions are not nested, even though the effective radius increases and the construction passage set grows.
+
+| Query | Original | E1 candidate | E2 candidate |
+|---|---|---|---|
+| (-2.5,0) | Yes | Yes | Yes |
+| (3,0) | No | Yes | No |
+| (0,-2.5) | Yes | Yes | No |
+| (0,2.75) | No | Yes | Yes |
+
+These are geometric membership results, not independent domain labels. In particular, loss of previously accepted membership is a regression signal, not by itself proof of a domain failure. For a fixed center and radius, increasing the extension is monotone; recomputing the centroid and radius from additional passages is not generally monotone.
+
+### E3 — Candidate qualification and publication boundary
+
+A new passage can be admitted only after evidence qualification. Even if independently qualified, the changed envelope must undergo regression checks. Record E1 and E2 as separate candidate deltas against the original version, recompute affected sections and invalidate dependent certificates. Compare with alternatives such as a local passage union or a context-qualified fork. Preserve the published version until independent qualification succeeds. See SPEC-007.
 
 ## 10. Reference implementation (Python 3)
 
@@ -213,11 +242,33 @@ assert [aggregate(evaluate(models[u], p)[0] for u,p in enumerate(q))
 new = build(history[1] + [(4,0)], .5)
 assert evaluate(new, (3,0))[0] == 'yes'
 assert evaluate(models[1], (-2.5,0))[0] == 'yes'
-assert evaluate(new, (-2.5,0))[0] == 'no'
+assert evaluate(new, (-2.5,0))[0] == 'yes'
+nonmonotone = build(history[1] + [(0,1)], .5)
+assert all(evaluate(nonmonotone, p)[0] == 'yes'
+           for p in history[1] + [(0,1)])
+for p, expected in [((-2.5,0), ('yes','yes','yes')),
+                    ((3,0), ('no','yes','no')),
+                    ((0,-2.5), ('yes','yes','no')),
+                    ((0,2.75), ('no','yes','yes'))]:
+    assert tuple(evaluate(m, p)[0] for m in
+                 (models[1], new, nonmonotone)) == expected
+assert models[1] == build(history[1], .5)
+print('E1 expansion and E2 non-monotonic evolution passed')
 print('Core fixture assertions passed')
 ```
 
-Save the code as `ex001.py` and run `python3 ex001.py`. No third-party dependencies are required. Expected output is the four margin/count rows followed by the assertion completion message. For an independent reproduction, record Python version, platform, source hash, input version and output. Do not interpret a passing assertion as validation of the full TCI architecture.
+Save the code as `ex001.py` and run `python3 ex001.py`. No third-party dependencies are required. Expected output is the four margin/count rows followed by the E1/E2 confirmation and the core assertion completion message. For an independent reproduction, record Python version, platform, source hash, input version and output. Do not interpret a passing assertion as validation of the full TCI architecture.
+
+Release correction verification: the revised embedded script was executed successfully with Python 3.13.5. All embedded assertions passed. This is a synthetic fixture check, not full conformance or domain validation.
+
+```text
+0 (1, 2, 1, 2)
+0.25 (2, 2, 1, 1)
+0.5 (3, 2, 1, 0)
+1 (3, 3, 0, 0)
+E1 expansion and E2 non-monotonic evolution passed
+Core fixture assertions passed
+```
 
 ## 11. Qualification and residual record
 
@@ -273,6 +324,7 @@ For `k` aligned sections, total construction work is proportional to the sum of 
 | C13 | Gap counterexample | Report false acceptance against reference |
 | C14 | Margin sweep | Nondecreasing accepted set for fixed center |
 | C15 | New passage | Recompute center and radius; no automatic publication |
+| C15a | Non-collinear new passage | Detect both lost and gained membership; preserve original model |
 | C16 | Stale index certificate | Invalidate or requalify |
 | C17 | Historical model | Remains unchanged after candidate construction |
 | C18 | Sampled trajectory Yes | No implicit continuous or domain guarantee |
