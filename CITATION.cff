@@ -7,7 +7,7 @@ authors:
     given-names: Sizhe
 version: 0.1.0
 license: Apache-2.0
-date-released: '2026-12-08'
+date-released: '2026-12-09'
 repository-code: "https://github.com/sizhet/Trajectory-Channel-Intelligence"
 abstract: >-
   Trajectory Channel Intelligence (TCI) is a specification-first research program
