@@ -320,7 +320,9 @@ See [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md), [Future Di
 
 ## 14. Citation, License and Release
 
-Use [CITATION.cff](CITATION.cff) for authoritative citation metadata and [LICENSE](LICENSE) for applicable reuse terms once the release is assembled. Cite the specific version or commit used in experiments. A DOI should be added only after it has been assigned and verified; none is asserted here.
+Use [CITATION.cff](CITATION.cff) for authoritative citation metadata and [LICENSE](LICENSE) for applicable reuse terms once the release is assembled. Cite the specific version or commit used in experiments. 
+
+DOI: 10.5281/zenodo.25031209
 
 The initial release is intended to archive the research architecture and proposed contracts. It does not certify a production implementation, validated trading system, geological discovery system or autonomous decision engine.
 

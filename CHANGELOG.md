@@ -13,6 +13,8 @@ No post-v0.1.0 changes are recorded yet. Future accepted changes should be liste
 
 **Release status:** Initial specification-first research baseline. The preparation date is not a verified publication date. Confirm the actual release date when publishing the GitHub release and DOI record.
 
+DOI: 10.5281/zenodo.25031209
+
 ### Added — Computing foundation
 
 - Generalized CCC-based representation of trajectories, trajectory occurrences, passages and channels, preserving structural context alongside metric-space positions.

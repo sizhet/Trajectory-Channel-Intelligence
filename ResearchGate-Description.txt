@@ -21,4 +21,6 @@ TCI invites contributions in computational geometry, hybrid computation, process
 
 Research principle: Build the smallest qualified computation first. Preserve the residuals. Let independent evidence determine the next intelligence to grow.
 
+DOI: 10.5281/zenodo.25031209
+
 Keywords: Trajectory Channel Intelligence; Structural Intelligence; CCC; Cross-section Computation; Variable-size Block Index; Two-Ways CCC; Differential Trees; Constrained Delta Evolution; Growing Method Intelligence; Process Decision Intelligence; AI-Native Architecture; Large Language Models; Active Trajectory Channel Distillation; Discrete-Continuous Perspective Unification.

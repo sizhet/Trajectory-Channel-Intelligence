@@ -7,6 +7,7 @@ authors:
     given-names: Sizhe
 version: 0.1.0
 license: Apache-2.0
+doi: 10.5281/zenodo.25031209
 date-released: '2026-12-09'
 repository-code: "https://github.com/sizhet/Trajectory-Channel-Intelligence"
 abstract: >-
